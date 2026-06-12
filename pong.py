@@ -1,9 +1,9 @@
 from drawille import Canvas
 import curses
 import numpy as np
-import itertools
 import time
-import os, sys
+import os
+import sys
 
 X = 0
 Y = 1
@@ -65,9 +65,6 @@ class Ball(object):
             self.velocity[Y] = direction
         if self.position[Y] < self.bounds[Y] or self.position[Y] > self.bounds[YSEC]:
             quit()
-
-
-
 
     def draw(self):
         start = self.position

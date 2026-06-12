@@ -1,4 +1,5 @@
-import sys, os, tty, termios
+import os
+import tty
 
 def read(stdin):
     try:

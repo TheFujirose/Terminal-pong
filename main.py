@@ -1,7 +1,8 @@
 import multiprocessing as mp
 import pong
 import readchar
-import sys, termios
+import sys
+import termios
 
 if __name__ == '__main__':
     print(readchar.main)
